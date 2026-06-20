@@ -74,7 +74,7 @@ build = [
   "wheel",
 ]
 test = [
-  "pytest == 9.0.2",
+  "pytest == 9.1.1",
   "flake8",
   "pytest-cov",
   "pathos",
